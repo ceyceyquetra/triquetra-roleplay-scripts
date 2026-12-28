@@ -68,6 +68,10 @@ Fiyatlar, maaşlar, araçlar, mekanlar ve animasyonlar her kaynağın `config.lu
 
 Sunucu tarafındaki ana akışlar otomatik olarak test edildi. Animasyonların hepsi oyunda denenmedi. Hata bulursan Issues bölümüne yaz.
 
+### Lisans
+
+[MIT](LICENSE)
+
 ---
 
 ## English
@@ -133,3 +137,7 @@ Prices, salaries, vehicles, places and animations are set in each resource's `co
 ### Status
 
 The main server-side flows were tested automatically. Not every animation has been tried in game. If you find a bug, please open an issue.
+
+### License
+
+[MIT](LICENSE)
